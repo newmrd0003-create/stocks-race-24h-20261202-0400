@@ -25,11 +25,11 @@ Strategy (written from the kit spec + dev-window measurements, no baselines):
   from the bars the harness sends. One reply per batch, at most 16 orders.
 
 Dev-window result (grade-local, reproduced by an independent backtest):
-net PnL about +$16.50, 26 trades, max drawdown ~0.8%, net PnL at 2x fees
-about +$9.19. First half about +$19.59, second half about -$3.09: the
-falling half still loses a little (long-only, no shorts), but far less than
-the first half gains; no parameter set in this family made the second half
-profitable while keeping >= 20 trades, so that target is reported as missed.
+net PnL +$19.79, 28 trades, max drawdown 0.94%, net PnL at 2x fees +$14.46.
+First half +$22.82, second half -$3.02: the falling half still loses a
+little (long-only, no shorts), but far less than the first half gains; no
+parameter set in this family made the second half profitable while keeping
+>= 20 trades, so that target is reported as missed.
 """
 
 import math
